@@ -56,7 +56,7 @@ activeFeature(x) <- value
     [`weibullDecay`](https://github.com/sysbiolab/PathwaySpace/reference/weibullDecay.md)).
 
   - For `activeFeature()`: a single string matching a feature name (see
-    [`gs_features`](https://sysbiolab.github.io/RGraphSpace/reference/GraphSpace-accessors.html))
+    [`gs_features`](https://sysbiolab.github.io/RGraphSpace/reference/GraphSpace-features.html))
     or a node attribute (see
     [`gs_names`](https://sysbiolab.github.io/RGraphSpace/reference/GraphSpace-accessors.html)).
 
@@ -80,7 +80,7 @@ ps <- buildPathwaySpace(gtoy1, nrc = 100)
 #> Creating a 'PathwaySpace' object...
 
 # Check vertex names
-names(ps)
+gs_vertex_attr(ps, "name")
 #> [1] "n1" "n2" "n3" "n4" "n5"
 
 ##--------------------------------------
@@ -107,7 +107,8 @@ vertexSignal(ps) <- 1
 signal_mtx <- matrix(
   rep(rnorm(gs_vcount(ps)), 2),
   ncol = 2,
-  dimnames = list(names(ps), c("feature1", "feature2"))
+  dimnames = list(gs_vertex_attr(ps, "name"), 
+  c("feature1", "feature2"))
 )
 gs_fdata(ps) <- signal_mtx
 
@@ -125,7 +126,7 @@ vertexDecay(ps)[["n3"]]
 #>     y <- signal * 0.001^((x/0.15)^1.05)
 #>     return(y)
 #> }
-#> <environment: 0x5f439891cee0>
+#> <environment: 0x62af250ac3e0>
 #> attr(,"name")
 #> [1] "weibullDecay"
 

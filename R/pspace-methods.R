@@ -641,7 +641,7 @@ setMethod("getPathwaySpace", "PathwaySpace", function(ps, what = "status") {
 #' ps <- buildPathwaySpace(gtoy1, nrc = 100)
 #' 
 #' # Check vertex names
-#' names(ps)
+#' gs_vertex_attr(ps, "name")
 #' 
 #' ##--------------------------------------
 #' ## 'vertexSignal' accessor
@@ -665,7 +665,8 @@ setMethod("getPathwaySpace", "PathwaySpace", function(ps, what = "status") {
 #' signal_mtx <- matrix(
 #'   rep(rnorm(gs_vcount(ps)), 2),
 #'   ncol = 2,
-#'   dimnames = list(names(ps), c("feature1", "feature2"))
+#'   dimnames = list(gs_vertex_attr(ps, "name"), 
+#'   c("feature1", "feature2"))
 #' )
 #' gs_fdata(ps) <- signal_mtx
 #' 
@@ -755,7 +756,7 @@ setMethod("activeFeature", "PathwaySpace", function(x) {
   
 })
 
-#' @importFrom RGraphSpace gs_features gs_names gs_fdata gs_nodes
+#' @importFrom RGraphSpace gs_features gs_names gs_fetch_features gs_nodes
 #' @rdname vertexSignal-accessors
 #' @export
 setReplaceMethod("activeFeature", "PathwaySpace", function(x, value) {
@@ -782,7 +783,7 @@ setReplaceMethod("activeFeature", "PathwaySpace", function(x, value) {
   }
   if(b1){
     rlang::inform(sprintf("Setting active feature '%s' from feature matrix...", value))
-    vertexSignal(x) <- gs_fdata(x)[, value]
+    vertexSignal(x) <- gs_fetch_features(x, value, as_df = TRUE)[[value]]
   } else {
     rlang::inform(sprintf("Setting active feature '%s' from node attributes...", value))
     vertexSignal(x) <- gs_nodes(x)[, value]

@@ -1,5 +1,5 @@
 pandoc: '3.10'
-pkgdown: 2.2.0
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   articles/get-started: get-started.html
@@ -11,7 +11,7 @@ articles:
   articles/signal-aggregation-rules: signal-aggregation-rules.html
   articles/sparse-feature-sets: sparse-feature-sets.html
   articles/spatial-transcriptomics: spatial-transcriptomics.html
-last_built: 2026-09-30T01:38Z
+last_built: 2026-11-28T18:26Z
 urls:
   reference: https://github.com/sysbiolab/PathwaySpace/reference
   article: https://github.com/sysbiolab/PathwaySpace/articles

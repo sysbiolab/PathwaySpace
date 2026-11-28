@@ -33,88 +33,104 @@ exportMethods(vertexSignal)
 import(methods)
 importClassesFrom(RGraphSpace,GraphSpace)
 importFrom(RANN,nn2)
-importFrom(RGraphSpace,"gs_edge_attr<-")
-importFrom(RGraphSpace,"gs_vertex_attr<-")
-importFrom(RGraphSpace,GraphSpace)
-importFrom(RGraphSpace,getGraphSpace)
-importFrom(RGraphSpace,gs_ecount)
-importFrom(RGraphSpace,gs_edge_attr)
-importFrom(RGraphSpace,gs_fdata)
-importFrom(RGraphSpace,gs_features)
-importFrom(RGraphSpace,gs_image)
-importFrom(RGraphSpace,gs_names)
-importFrom(RGraphSpace,gs_nodes)
-importFrom(RGraphSpace,gs_vcount)
-importFrom(RGraphSpace,gs_vertex_attr)
-importFrom(RGraphSpace,normalizeGraphSpace)
-importFrom(RGraphSpace,plotGraphSpace)
-importFrom(RGraphSpace,summary)
-importFrom(RGraphSpace,theme_gspace_coords)
-importFrom(RGraphSpace,updateGraphSpace)
+importFrom(RGraphSpace,
+  "gs_edge_attr<-",
+  "gs_vertex_attr<-",
+  GraphSpace,
+  getGraphSpace,
+  gs_ecount,
+  gs_edge_attr,
+  gs_features,
+  gs_fetch_features,
+  gs_image,
+  gs_names,
+  gs_nodes,
+  gs_vcount,
+  gs_vertex_attr,
+  normalizeGraphSpace,
+  plotGraphSpace,
+  summary,
+  theme_gspace_coords,
+  updateGraphSpace
+)
 importFrom(colorspace,lighten)
 importFrom(ggnewscale,new_scale_fill)
-importFrom(ggplot2,aes)
-importFrom(ggplot2,annotate)
-importFrom(ggplot2,annotation_raster)
-importFrom(ggplot2,coord_fixed)
-importFrom(ggplot2,element_blank)
-importFrom(ggplot2,element_line)
-importFrom(ggplot2,element_rect)
-importFrom(ggplot2,element_text)
-importFrom(ggplot2,expansion)
-importFrom(ggplot2,geom_area)
-importFrom(ggplot2,geom_hline)
-importFrom(ggplot2,geom_line)
-importFrom(ggplot2,geom_point)
-importFrom(ggplot2,geom_raster)
-importFrom(ggplot2,geom_segment)
-importFrom(ggplot2,ggplot)
-importFrom(ggplot2,labs)
-importFrom(ggplot2,margin)
-importFrom(ggplot2,rel)
-importFrom(ggplot2,scale_fill_gradientn)
-importFrom(ggplot2,scale_x_continuous)
-importFrom(ggplot2,scale_y_continuous)
-importFrom(ggplot2,theme)
-importFrom(ggplot2,theme_bw)
-importFrom(ggplot2,theme_gray)
-importFrom(ggplot2,theme_minimal)
-importFrom(ggplot2,xlab)
-importFrom(ggplot2,ylab)
+importFrom(ggplot2,
+  aes,
+  annotate,
+  annotation_raster,
+  coord_fixed,
+  element_blank,
+  element_line,
+  element_rect,
+  element_text,
+  expansion,
+  geom_area,
+  geom_hline,
+  geom_line,
+  geom_point,
+  geom_raster,
+  geom_segment,
+  ggplot,
+  labs,
+  margin,
+  rel,
+  scale_fill_gradientn,
+  scale_x_continuous,
+  scale_y_continuous,
+  theme,
+  theme_bw,
+  theme_gray,
+  theme_minimal,
+  xlab,
+  ylab
+)
 importFrom(ggrepel,geom_text_repel)
-importFrom(grDevices,adjustcolor)
-importFrom(grDevices,as.raster)
-importFrom(grDevices,col2rgb)
-importFrom(grDevices,colorRampPalette)
-importFrom(grDevices,convertColor)
-importFrom(grDevices,rgb)
+importFrom(grDevices,
+  adjustcolor,
+  as.raster,
+  col2rgb,
+  colorRampPalette,
+  convertColor,
+  rgb
+)
 importFrom(grid,unit)
-importFrom(igraph,'E<-')
-importFrom(igraph,'V<-')
-importFrom(igraph,E)
-importFrom(igraph,V)
-importFrom(igraph,as_adjacency_matrix)
-importFrom(igraph,as_edgelist)
-importFrom(igraph,degree)
-importFrom(igraph,distances)
-importFrom(igraph,ecount)
-importFrom(igraph,is_directed)
-importFrom(igraph,is_igraph)
-importFrom(igraph,simplify)
-importFrom(igraph,vcount)
-importFrom(igraph,which_mutual)
-importFrom(lifecycle,deprecate_soft)
-importFrom(lifecycle,deprecate_stop)
-importFrom(lifecycle,deprecated)
-importFrom(lifecycle,is_present)
-importFrom(rlang,abort)
-importFrom(rlang,warn)
+importFrom(igraph,
+  "E<-",
+  "V<-",
+  E,
+  V,
+  as_adjacency_matrix,
+  as_edgelist,
+  degree,
+  distances,
+  ecount,
+  is_directed,
+  is_igraph,
+  simplify,
+  vcount,
+  which_mutual
+)
+importFrom(lifecycle,
+  deprecate_soft,
+  deprecate_stop,
+  deprecated,
+  is_present
+)
+importFrom(rlang,
+  abort,
+  warn
+)
 importFrom(scales,rescale)
-importFrom(stats,density)
-importFrom(stats,median)
-importFrom(stats,quantile)
-importFrom(stats,runif)
-importFrom(stats,sd)
-importFrom(stats,weighted.mean)
-importFrom(utils,setTxtProgressBar)
-importFrom(utils,txtProgressBar)
+importFrom(stats,
+  density,
+  median,
+  quantile,
+  runif,
+  sd,
+  weighted.mean
+)
+importFrom(utils,
+  setTxtProgressBar,
+  txtProgressBar
+)

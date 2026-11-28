@@ -67,7 +67,7 @@ data('gtoy1', package = 'RGraphSpace')
 ps <- buildPathwaySpace(gtoy1, nrc = 100)
 
 # Check vertex names
-names(ps)
+gs_vertex_attr(ps, "name")
 
 ##--------------------------------------
 ## 'vertexSignal' accessor
@@ -91,7 +91,8 @@ vertexSignal(ps) <- 1
 signal_mtx <- matrix(
   rep(rnorm(gs_vcount(ps)), 2),
   ncol = 2,
-  dimnames = list(names(ps), c("feature1", "feature2"))
+  dimnames = list(gs_vertex_attr(ps, "name"), 
+  c("feature1", "feature2"))
 )
 gs_fdata(ps) <- signal_mtx
 
